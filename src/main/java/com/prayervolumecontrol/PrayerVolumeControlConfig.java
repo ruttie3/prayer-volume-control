@@ -96,6 +96,14 @@ public interface PrayerVolumeControlConfig extends Config
 	default int clarityOfThought() { return 100; }
 
 	@ConfigItem(
+			keyName = "deadeye",
+			name = "Deadeye",
+			description = "Modify volume for Deadeye (set to 100 for default volume)",
+			section = prayerSection
+	)
+	default int deadeye() { return 100; }
+
+	@ConfigItem(
 			keyName = "eagle_eye",
 			name = "Eagle Eye",
 			description = "Modify volume for Eagle Eye (set to 100 for default volume)",
@@ -142,6 +150,14 @@ public interface PrayerVolumeControlConfig extends Config
 			section = prayerSection
 	)
 	default int mysticMight() { return 100; }
+
+	@ConfigItem(
+			keyName = "mystic_vigour",
+			name = "Mystic Vigour",
+			description = "Modify volume for Mystic Vigour (set to 100 for default volume)",
+			section = prayerSection
+	)
+	default int mysticVigour() { return 100; }
 
 	@ConfigItem(
 			keyName = "piety",

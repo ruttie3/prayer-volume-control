@@ -12,7 +12,7 @@ import net.runelite.client.plugins.PluginDescriptor;
 
 @Slf4j
 @PluginDescriptor(
-	name = "Prayer volume control"
+		name = "Prayer volume control"
 )
 public class PrayerVolumeControlPlugin extends Plugin
 {
@@ -46,6 +46,10 @@ public class PrayerVolumeControlPlugin extends Plugin
 				soundVolume = config.clarityOfThought();
 				isPrayer = true;
 				break;
+			case SoundEffectID.PRAYER_ACTIVATE_DEADEYE:
+				soundVolume = config.deadeye();
+				isPrayer = true;
+				break;
 			case SoundEffectID.PRAYER_ACTIVATE_EAGLE_EYE:
 				soundVolume = config.eagleEye();
 				isPrayer = true;
@@ -68,6 +72,10 @@ public class PrayerVolumeControlPlugin extends Plugin
 				break;
 			case SoundEffectID.PRAYER_ACTIVATE_MYSTIC_MIGHT:
 				soundVolume = config.mysticMight();
+				isPrayer = true;
+				break;
+			case SoundEffectID.PRAYER_ACTIVATE_MYSTIC_VIGOUR:
+				soundVolume = config.mysticVigour();
 				isPrayer = true;
 				break;
 			case SoundEffectID.PRAYER_ACTIVATE_PIETY:
